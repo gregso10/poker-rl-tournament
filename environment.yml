@@ -1,0 +1,29 @@
+name: poker-rl
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch
+  - pytorch-cuda=11.8
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - tqdm
+  - pyyaml
+  - pip
+  - pip:
+    - rlcard==1.0.5
+    - stable-baselines3>=2.0.0
+    - gymnasium>=0.28.0
+    - fastapi>=0.104.0
+    - uvicorn>=0.24.0
+    - pydantic>=2.0.0
+    - tensorboard>=2.13.0
+
+# to activate environement
+# conda env create -f environment.yml
+# conda activate poker-rl
